@@ -1,0 +1,41 @@
+{
+  "name": "cs2-skin-graph",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "seed": "tsx scripts/seed-neo4j.ts",
+    "ingest": "tsx scripts/ingest-csfloat.ts",
+    "enrich": "tsx scripts/enrich-steam.ts",
+    "enrich-images": "tsx scripts/enrich-skin-images.ts",
+    "import-all": "tsx scripts/import-all-skins.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "dotenv": "^17.4.2",
+    "framer-motion": "^12.39.0",
+    "lucide-react": "^1.16.0",
+    "neo4j-driver": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-force-graph-3d": "^1.29.1",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/three": "^0.184.1",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "playwright": "^1.60.0",
+    "tailwindcss": "^4.3.0",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
